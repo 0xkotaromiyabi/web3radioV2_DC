@@ -16,6 +16,14 @@ const stations = [
         image_url: "https://pbs.twimg.com/profile_images/1615234149959602177/X9q9p7G0_400x400.jpg"
     },
     {
+        id: 'volarefm',
+        name: 'Volare FM Pontianak',
+        streamUrl: 'https://streaming.volarefm.com/',
+        genre: 'news',
+        description: 'Shape Your Taste!',
+        image_url: "https://static-roov.rctiplus.id/images/radio/radio-volare-pontianak-1679304506.jpg"
+    },
+    {
         id: 'iradio',
         name: 'i-Radio',
         streamUrl: 'https://n04.radiojar.com/4ywdgup3bnzuv?1744076195=&rj-tok=AAABlhMxTIcARnjabAV4uyOIpA&rj-ttl=5',
