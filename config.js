@@ -1,4 +1,4 @@
 module.exports = {
-    applicationId: '1315322199342579744',
-    publicKey: 'a4031c0509240a783096724d5ea67ea11aea0fb58e2e5240908e582165f01206'
+    applicationId: '1313748206458376283',
+    publicKey: '536dcf3e4172bd6a86ac0fe46b74228f10a2c4b64470bee478b7b7b03964377b'
 };
